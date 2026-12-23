@@ -1,0 +1,38 @@
+{
+  "dataset": "UCI Student Performance, Portuguese language course",
+  "target": "Final Grade",
+  "features": [
+    "First Period Grade",
+    "Second Period Grade",
+    "Weekly Study Time Band",
+    "Past Class Failures"
+  ],
+  "rows": 649,
+  "exact_duplicate_rows_removed": 0,
+  "train_rows": 519,
+  "test_rows": 130,
+  "seed": 42,
+  "model": "Ridge regression",
+  "training_cross_validation_mae": {
+    "Ridge regression": 0.8155026167710282,
+    "Random forest": 0.8736510511610653,
+    "Histogram gradient boosting": 0.9264739969605807
+  },
+  "test": {
+    "mae": 0.7426909874020613,
+    "rmse": 1.1557540727407878,
+    "r2": 0.8630223152623606
+  },
+  "test_baselines": {
+    "Training mean grade": {
+      "mae": 2.3946050096339113,
+      "rmse": 3.1725903070595547,
+      "r2": -0.032159804579835916
+    },
+    "Second period grade": {
+      "mae": 0.676923076923077,
+      "rmse": 1.1701413458342411,
+      "r2": 0.8595907866313924
+    }
+  }
+}

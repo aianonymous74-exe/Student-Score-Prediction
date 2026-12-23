@@ -1,0 +1,41 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test, lint, and coverage output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter temporary checkpoint folders
+.ipynb_checkpoints/
+
+# Streamlit secrets (keep .streamlit/config.toml tracked)
+.streamlit/secrets.toml
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset download and incomplete download temp file
+/data/student-performance.zip
+/data/student-performance.part
+
+# Build output and logs
+build/
+dist/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
